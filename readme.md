@@ -1,5 +1,5 @@
 # MrKraken's String Replacements
-### (English) Community Translated .ini for **Star Citizen [Build: sc-alpha-5.0.0_live_13468618]**
+### (English) Community Translated .ini for **Star Citizen [Build: sc-alpha-5.0.0_live_13486822]**
 ##  ⚠️ You **need** to check for an update to this file every patch ⚠️
 > [!CAUTION]
 > Not officially endorsed or approved by CIG. Considered a 3rd party contribution: Use at your own discretion. Further information below.
@@ -30,6 +30,7 @@
   - Added Ace Pilot %
 - Added contract cooldown info [2026-11-10]
 - Added contract debug name (for fellow issue council nerds) [2026-11-10]
+- Factions like Eckhart with multi-awarding rep tracks will now display the track(s) [2026-12-30]
 ### Mining
 - Hephaestanite (Raw) shortened to Heph (Raw)
 - Mining UI text shortened to avoid crossover with values
@@ -46,6 +47,10 @@
 - Reformatted the Mining guide journal entry to group ores by rarity
   - nb. I do not verify that the source journal entry is in any way accurate.
 - Added some QoL quick tips to the Refuelling Guide
+### Misc
+- The first line of global.ini will now have a starstrings version key `starstrings_for_version=sc-alpha-5.0.0_live_13486822` [2026-12-30]
+  - PSS Delta now also has (Nyx I L1) suffix
+- People's Service Station's names reduced to PSS to minimise clutter [2026-12-30]
 
 If you want to use bits from different translation packs you've found, check out [BeltaKoda's web based tool](https://beltakoda.github.io/StarMeld/)
 
